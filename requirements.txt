@@ -1,0 +1,5 @@
+youtube-transcript-api
+newspaper3k
+transformers
+torch
+regex
